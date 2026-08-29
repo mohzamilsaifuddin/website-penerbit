@@ -71,6 +71,9 @@ Session::start();
 // Parse Request URI
 $requestUri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 $requestMethod = strtoupper($_SERVER['REQUEST_METHOD'] ?? 'GET');
+if ($requestMethod === 'HEAD') {
+    $requestMethod = 'GET';
+}
 
 // Normalize URI (remove trailing slash except root)
 $path = rtrim($requestUri, '/');
