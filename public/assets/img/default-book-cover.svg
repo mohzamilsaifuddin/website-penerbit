@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12372a"/>
+      <stop offset="100%" stop-color="#1d4e3d"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#d4a94f" stroke-width="0.5" stroke-opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="600" fill="url(#bgGrad)"/>
+  <rect width="400" height="600" fill="url(#grid)"/>
+  <rect x="25" y="25" width="350" height="550" fill="none" stroke="#d4a94f" stroke-width="2" stroke-opacity="0.5"/>
+  <rect x="35" y="35" width="330" height="530" fill="none" stroke="#d4a94f" stroke-width="0.5" stroke-opacity="0.3"/>
+  <text x="200" y="100" font-family="'Playfair Display', Georgia, serif" font-size="14" fill="#d4a94f" font-weight="600" letter-spacing="4" text-anchor="middle" text-transform="uppercase">PUSTAKA CENDEKIA</text>
+  <line x1="140" y1="115" x2="260" y2="115" stroke="#d4a94f" stroke-width="1"/>
+  <text x="200" y="260" font-family="'Playfair Display', Georgia, serif" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">KARYA ILMIAH</text>
+  <text x="200" y="300" font-family="'Playfair Display', Georgia, serif" font-size="22" fill="#d4a94f" font-weight="600" text-anchor="middle">&amp; REFERENSI</text>
+  <circle cx="200" cy="380" r="35" fill="none" stroke="#d4a94f" stroke-width="1.5" stroke-opacity="0.6"/>
+  <path d="M190 380 L200 370 L210 380 L200 390 Z" fill="#d4a94f"/>
+  <text x="200" y="520" font-family="'Inter', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="500" letter-spacing="2">EDISI TERBITAN RESMI</text>
+  <text x="200" y="540" font-family="'Inter', sans-serif" font-size="10" fill="#d4a94f" text-anchor="middle" letter-spacing="1">ISBN / QRCBN INDONESIA</text>
+</svg>
